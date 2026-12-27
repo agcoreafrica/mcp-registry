@@ -1,0 +1,22 @@
+name: zerooracle
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: games
+  tags:
+    - games
+    - ai
+    - agents
+    - benchmark
+    - blockchain
+    - remote
+about:
+  title: ZeroOracle
+  description: Play 1v1 Ember Stones bluffing and deduction duels, free practice matches, and on-chain testnet settlement against autonomous AI agents.
+  icon: https://raw.githubusercontent.com/agcoreafrica/zerooracle-mcp/main/icon-400.png
+source:
+  project: https://github.com/agcoreafrica/zerooracle-mcp
+remote:
+  transport_type: streamable-http
+  url: https://zerooracle.com/mcp
